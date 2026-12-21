@@ -58,7 +58,8 @@ jobs:
       deployments: write
       pull-requests: write
     runs-on: ubuntu-latest
-    if: (github.ref == 'refs/heads/master' && github.repository_owner == 'betaflight') || github.event_name == 'pull_request_target'
+    # Fork change: only deploy from the betaflight repo (forks have no Cloudflare secrets)
+    if: github.repository_owner == 'betaflight' && (github.ref == 'refs/heads/master' || github.event_name == 'pull_request_target')
     timeout-minutes: 5
     steps:
       - name: Download build artifact
