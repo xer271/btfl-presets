@@ -165,6 +165,7 @@
       "clear",
       "debug",
       "defaults",
+      "freestyle",
       "g473",
       "hd",
       "hdzero",
@@ -290,27 +291,30 @@
       "priority": 0
     },
     {
-      "fullPath": "presets/2025.12/rates/defaults.txt",
-      "hash": "cfe1b576b4077ceb70d6a33dacd0dc8360aea03710595b25182919f5a293d1cc",
-      "title": "Default rates",
+      "fullPath": "presets/2025.12/rates/xer/xer_freestyle.txt",
+      "hash": "2a5d84933e3e3c8c1611f06fed3cc20ee815a68bbe860df9db6a79dbca42fc07",
+      "title": "xer | Freestyle",
       "firmware_version": [
-        "2025.12"
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "RATES",
-      "status": "OFFICIAL",
+      "status": "COMMUNITY",
       "keywords": [
-        "defaults",
+        "freestyle",
+        "racing",
         "rates",
-        "actual"
+        "actual",
+        "xer"
       ],
-      "author": "Betaflight",
-      "hidden": true,
-      "priority": 0
+      "author": "xer",
+      "priority": 10000
     },
     {
-      "fullPath": "presets/2025.12/rates/xer/xer_race_rates.txt",
-      "hash": "524556fcf5495c7e0feca85172704cbb4865c08cbfbac0349fe677d6f12e519b",
-      "title": "xer | Race Rates",
+      "fullPath": "presets/2025.12/rates/xer/xer_race.txt",
+      "hash": "cd11b96644d01a2248da64b45c98c75a7966b4ea9b78ce6ae2855634893e1ba3",
+      "title": "xer | Race",
       "firmware_version": [
         "2025.12",
         "2026.6",
