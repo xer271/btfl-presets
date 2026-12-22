@@ -168,6 +168,7 @@
       "freestyle",
       "g473",
       "hd",
+      "hdz",
       "hdzero",
       "meteor65",
       "modes",
@@ -191,7 +192,7 @@
   "presets": [
     {
       "fullPath": "presets/2025.12/modes/xer/xer_modes.txt",
-      "hash": "f307652bd0a72bd001063d74c565489fb3841616bb8c88eaa1673e576ca5312e",
+      "hash": "d1cba32d9fdc606d6cfdb9c5a1b8aa0458488efd15197c2b4118013ee1daeaae",
       "title": "xer | Modes",
       "firmware_version": [
         "2025.12",
@@ -251,8 +252,8 @@
     },
     {
       "fullPath": "presets/2025.12/osd/xer/xer_hdzero_osd.txt",
-      "hash": "0a950a61c66247b75fa5248dd1160249900e4f060aac05e3e03aea9278c89f14",
-      "title": "xer | HDZero OSD",
+      "hash": "951b3f0e5edf0855f9c705011c7b9893df52100452215d7a1b1a270cdb4e50e8",
+      "title": "xer | HDZ OSD",
       "firmware_version": [
         "2025.12"
       ],
@@ -261,6 +262,7 @@
       "keywords": [
         "osd",
         "hdzero",
+        "hdz",
         "hd",
         "race",
         "xer"
@@ -292,8 +294,8 @@
     },
     {
       "fullPath": "presets/2025.12/rates/xer/xer_freestyle.txt",
-      "hash": "2a5d84933e3e3c8c1611f06fed3cc20ee815a68bbe860df9db6a79dbca42fc07",
-      "title": "xer | Freestyle",
+      "hash": "e4bc6f813a072e8976cded4c43422c75ba202562cb99e339f67ec571fced2df7",
+      "title": "xer | Freestyle Rates",
       "firmware_version": [
         "2025.12",
         "2026.6",
@@ -313,8 +315,8 @@
     },
     {
       "fullPath": "presets/2025.12/rates/xer/xer_race.txt",
-      "hash": "cd11b96644d01a2248da64b45c98c75a7966b4ea9b78ce6ae2855634893e1ba3",
-      "title": "xer | Race",
+      "hash": "0dee663c1554128b4adb5918e8baa540bc4ce0bd7cde73ccb2011bab56be1d7f",
+      "title": "xer | Race Rates",
       "firmware_version": [
         "2025.12",
         "2026.6",
@@ -333,8 +335,8 @@
     },
     {
       "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_air_4in1.txt",
-      "hash": "872735d2be44480438a8c9f528ca23e6299743b76593492372742fa30141b73e",
-      "title": "xer | VTX: BETAFPV AIR 4in1",
+      "hash": "f38dc1926aecbf3691401f1106fe49ec68588e51e087595a0367283706293475",
+      "title": "xer | VTX: BetaFPV Air 4in1",
       "firmware_version": [
         "2025.12",
         "2026.6",
@@ -397,8 +399,8 @@
     },
     {
       "fullPath": "presets/2026.12/osd/xer/xer_hdzero_osd.txt",
-      "hash": "7056f09716960eedb0684a8368821d9a41f7311eb1a01c433bf18ed7b9a7a26e",
-      "title": "xer | HDZero OSD",
+      "hash": "d310a7f90bb7d7f590755287d66c0db99f7020e7c94f61cd60ae11e6f9bf1e7b",
+      "title": "xer | HDZ OSD",
       "firmware_version": [
         "2026.12"
       ],
@@ -407,6 +409,7 @@
       "keywords": [
         "osd",
         "hdzero",
+        "hdz",
         "hd",
         "race",
         "xer"
@@ -453,8 +456,8 @@
     },
     {
       "fullPath": "presets/2026.6/osd/xer/xer_hdzero_osd.txt",
-      "hash": "8855284547ac31dea42492aabd4012ec83b55afabc0cde47e5c25838bcab7270",
-      "title": "xer | HDZero OSD",
+      "hash": "1270a6f435a541d35382a1553cb2785fd504a03df8619ed6742f551347b6f7ce",
+      "title": "xer | HDZ OSD",
       "firmware_version": [
         "2026.6"
       ],
@@ -463,6 +466,7 @@
       "keywords": [
         "osd",
         "hdzero",
+        "hdz",
         "hd",
         "race",
         "xer"
