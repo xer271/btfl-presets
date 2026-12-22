@@ -6,7 +6,7 @@
 #$ AUTHOR: xer
 #$ DESCRIPTION: xer's HDZero race OSD, as used on the 5" race (HDZero Halo) and TT fleets.
 #$ DESCRIPTION: Shows average cell voltage, link quality, TX power, timer, throttle, VTX channel, craft and pilot name and the turtle arrow.
-#$ DESCRIPTION: Resets the OSD to 2025.12 defaults first, so any elements not listed here are turned off. Set up the HDZero VTX itself with the xer VTX: HDZero preset.
+#$ DESCRIPTION: Resets the OSD to 2025.12 defaults first, so any elements not listed here are turned off. Set up the HDZero VTX itself with the official HDZero VTXs preset.
 #$ INCLUDE: presets/2025.12/osd/defaults.txt
 
 set osd_warn_bitmask = 286719
