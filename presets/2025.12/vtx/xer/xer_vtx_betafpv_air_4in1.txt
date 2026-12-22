@@ -1,0 +1,41 @@
+#$ TITLE: xer | VTX: BETAFPV AIR 4in1
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: VTX
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: vtx, vtx table, analog, betafpv, air, 4in1, g473, air65, meteor65, pit mode, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: Analog VTX table for the BETAFPV AIR 4in1 (G473). 25 / 100 / 200 / 400 mW and PIT.
+#$ DESCRIPTION:
+#$ DESCRIPTION: - Option: 3-position pit switch on AUX4
+#$ DISCLAIMER: All previous VTX table settings will be reset.
+#$ INCLUDE_DISCLAIMER: misc/disclaimer/en/vtxtable.txt
+#$ INCLUDE: presets/4.3/vtx/defaults_vtx_tables.txt
+
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A FACTORY 5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B FACTORY 5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E FACTORY 5705 5685 5665 5645 5885 5905 5925 5945
+vtxtable band 4 FATSHARK F FACTORY 5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R FACTORY 5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWRACE  L FACTORY 5362 5399 5436 5473 5510 5547 5584 5621
+vtxtable powerlevels 5
+vtxtable powervalues 1 2 3 4 0
+vtxtable powerlabels 25 100 200 400 PIT
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) AUX4 pit switch
+    #$ OPTION BEGIN (UNCHECKED): 25 / pit / 25
+        vtx 0 3 0 0 1 900 1300
+        vtx 1 3 0 0 5 1300 1700
+        vtx 2 3 0 0 1 1700 2100
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 25 / pit / 400
+        vtx 0 3 0 0 1 900 1300
+        vtx 1 3 0 0 5 1300 1700
+        vtx 2 3 0 0 4 1700 2100
+    #$ OPTION END
+#$ OPTION_GROUP END
+

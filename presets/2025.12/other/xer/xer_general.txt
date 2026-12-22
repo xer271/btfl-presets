@@ -1,20 +1,22 @@
-#$ TITLE: xer general setup
+#$ TITLE: xer | General Setup
 #$ FIRMWARE_VERSION: 2025.12
 #$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OTHER
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: beeper, pilot name, props out, debug, xer
 #$ AUTHOR: xer
-#$ DESCRIPTION: The small settings xer sets on every quad: pilot name, quiet beepers, props-out motor direction, FFT debug for blackbox and cell voltage telemetry.
-#$ DESCRIPTION: Each part is a separate option, so untick anything a given quad shouldn't get.
-#$ DESCRIPTION: Props out (yaw motors reversed) changes which way the quad yaws. Check motor direction before flying.
+#$ PARSER: MARKED
+#$ DESCRIPTION: Small settings for every quad. Untick what a quad shouldn't get.
+#$ DESCRIPTION:
+#$ DESCRIPTION: - **Props out** reverses motor direction. Check before flying.
 #$ FORCE_OPTIONS_REVIEW: TRUE
 
-#$ OPTION BEGIN (CHECKED): Pilot name "xer"
+#$ OPTION BEGIN (CHECKED): Pilot name xer
     set pilot_name = xer
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): Race beepers (only RX lost, RX set, critical battery, start-up)
+#$ OPTION BEGIN (CHECKED): Race beepers
     beeper -GYRO_CALIBRATED
     beeper RX_LOST
     beeper -RX_LOST_LANDING
@@ -40,19 +42,19 @@
     beeper -CAM_CONNECTION_CLOSE
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): DShot beacon on RX lost and RX set
+#$ OPTION BEGIN (CHECKED): DShot beacon
     beacon RX_LOST
     beacon RX_SET
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): Props out (yaw motors reversed)
+#$ OPTION BEGIN (CHECKED): Props out
     set yaw_motors_reversed = ON
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): FFT_FREQ debug mode for blackbox
+#$ OPTION BEGIN (CHECKED): FFT debug
     set debug_mode = FFT_FREQ
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): Send cell voltage in telemetry
+#$ OPTION BEGIN (CHECKED): Cell voltage telemetry
     set report_cell_voltage = ON
 #$ OPTION END
