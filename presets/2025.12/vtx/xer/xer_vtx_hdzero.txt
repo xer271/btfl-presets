@@ -7,7 +7,6 @@
 #$ AUTHOR: xer
 #$ DESCRIPTION: HDZero VTX table (25 and 200 mW) as used on xer's HD quads (HDZero Halo, TT, HDZero AIO).
 #$ DESCRIPTION: Sets the HD OSD canvas and turns off colored warnings, which HDZero can't show.
-#$ DESCRIPTION: Optional: a 3-position pit switch on AUX4 (low = 25 mW, middle = 0 mW, high = 25 mW). Middle uses the table's third power level, which sends 0 mW.
 #$ DESCRIPTION: The VTX UART is not set here: built-in HDZero VTXs don't need it, and other boards differ.
 #$ DISCLAIMER: All previous VTX table settings will be reset.
 #$ INCLUDE_DISCLAIMER: misc/disclaimer/en/vtxtable.txt
@@ -27,9 +26,3 @@ vtxtable powerlabels 25 200 0
 
 set vcd_video_system = HD
 set displayport_msp_fonts = 0,0,0,0
-
-#$ OPTION BEGIN (UNCHECKED): Pit switch on AUX4 (3 positions)
-    vtx 0 3 0 0 1 900 1200
-    vtx 1 3 0 0 3 1200 1600
-    vtx 2 3 0 0 1 1600 2100
-#$ OPTION END
