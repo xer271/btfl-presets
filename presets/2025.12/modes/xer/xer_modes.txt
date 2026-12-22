@@ -10,7 +10,7 @@
 #$ DESCRIPTION: - AUX1 high: Arm
 #$ DESCRIPTION: - AUX2 high: Beeper
 #$ DESCRIPTION: - AUX3 middle: Turtle
-#$ DESCRIPTION: - Option: USER1 on AUX4 high and low (HDZero Halo pit)
+#$ DESCRIPTION: - Option: USER1 on AUX4 high and low (HDZ Halo pit)
 
 aux 0 0 0 1700 2100 0 0
 aux 1 13 1 1700 2100 0 0

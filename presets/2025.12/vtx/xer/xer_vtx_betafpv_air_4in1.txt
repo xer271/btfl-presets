@@ -1,4 +1,4 @@
-#$ TITLE: xer | VTX: BETAFPV AIR 4in1
+#$ TITLE: xer | VTX: BetaFPV Air 4in1
 #$ FIRMWARE_VERSION: 2025.12
 #$ FIRMWARE_VERSION: 2026.6
 #$ FIRMWARE_VERSION: 2026.12
@@ -7,7 +7,7 @@
 #$ KEYWORDS: vtx, vtx table, analog, betafpv, air, 4in1, g473, air65, meteor65, pit mode, xer
 #$ AUTHOR: xer
 #$ PARSER: MARKED
-#$ DESCRIPTION: Analog VTX table for the BETAFPV AIR 4in1 (G473). 25 / 100 / 200 / 400 mW and PIT.
+#$ DESCRIPTION: Analog VTX table for the BetaFPV Air 4in1 (G473). 25 / 100 / 200 / 400 mW and PIT.
 #$ DESCRIPTION:
 #$ DESCRIPTION: - Option: 3-position pit switch on AUX4
 #$ DISCLAIMER: All previous VTX table settings will be reset.
