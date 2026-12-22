@@ -153,7 +153,9 @@
       "xer"
     ],
     "keywords": [
+      "4in1",
       "actual",
+      "air",
       "air65",
       "analog",
       "arm",
@@ -188,11 +190,12 @@
   "presets": [
     {
       "fullPath": "presets/2025.12/modes/xer/xer_modes.txt",
-      "hash": "bf6bdf2c7418427cc148fa7a3802606a6f679b39ec8be0385812415954b86e6b",
-      "title": "xer modes",
+      "hash": "f307652bd0a72bd001063d74c565489fb3841616bb8c88eaa1673e576ca5312e",
+      "title": "xer | Modes",
       "firmware_version": [
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "MODES",
       "status": "COMMUNITY",
@@ -228,8 +231,8 @@
     },
     {
       "fullPath": "presets/2025.12/osd/xer/xer_analog_osd.txt",
-      "hash": "7c1d794afb136c95afb92bbc774aee6a756582a02df50480a56c636a19194329",
-      "title": "xer analog OSD",
+      "hash": "62a1611d2b098456725a09c7b8f3e54db70db3250ec2cfb854085dc0bd9edb76",
+      "title": "xer | Analog OSD",
       "firmware_version": [
         "2025.12"
       ],
@@ -247,8 +250,8 @@
     },
     {
       "fullPath": "presets/2025.12/osd/xer/xer_hdzero_osd.txt",
-      "hash": "bf9f9acd61788b9baa98763393466fce5336ccde04456452100de3b0b52cbf11",
-      "title": "xer HDZero OSD",
+      "hash": "0a950a61c66247b75fa5248dd1160249900e4f060aac05e3e03aea9278c89f14",
+      "title": "xer | HDZero OSD",
       "firmware_version": [
         "2025.12"
       ],
@@ -266,11 +269,12 @@
     },
     {
       "fullPath": "presets/2025.12/other/xer/xer_general.txt",
-      "hash": "9da94e8c40fbdde469c275255e5b791e67e4d62b4a2d1f97d515e11eb36315d4",
-      "title": "xer general setup",
+      "hash": "2da1f5ddc59321d4cda75c646668113afe39e43d82c1df330ebe790ddd3cb354",
+      "title": "xer | General Setup",
       "firmware_version": [
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -305,11 +309,12 @@
     },
     {
       "fullPath": "presets/2025.12/rates/xer/xer_race_rates.txt",
-      "hash": "fa94953e92eb605d89fd9d9ecb27826e809b3616ce0291ad8c0ca42b6da28c47",
-      "title": "xer race rates",
+      "hash": "524556fcf5495c7e0feca85172704cbb4865c08cbfbac0349fe677d6f12e519b",
+      "title": "xer | Race Rates",
       "firmware_version": [
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -323,12 +328,13 @@
       "priority": 10000
     },
     {
-      "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_g473_analog.txt",
-      "hash": "17d7f536e3bc94a4475d0b80b2e932485aed2ad3052cdcbb0120074638ac1ce5",
-      "title": "xer VTX: BETAFPV G473 analog",
+      "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_air_4in1.txt",
+      "hash": "872735d2be44480438a8c9f528ca23e6299743b76593492372742fa30141b73e",
+      "title": "xer | VTX: BETAFPV AIR 4in1",
       "firmware_version": [
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -337,6 +343,8 @@
         "vtx table",
         "analog",
         "betafpv",
+        "air",
+        "4in1",
         "g473",
         "air65",
         "meteor65",
@@ -345,6 +353,62 @@
       ],
       "author": "xer",
       "priority": 1000000
+    },
+    {
+      "fullPath": "presets/2026.12/osd/defaults.txt",
+      "hash": "85e685fc4ab7e7798bb861d7379936a604ec8e3ad084816d1210ae985fd554e4",
+      "title": "Default 2026.12 OSD settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "OSD"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/xer/xer_analog_osd.txt",
+      "hash": "90045355d1b592892edae8a0ca56da41a20bc7d91d96913d2ae739de4a23ed92",
+      "title": "xer | Analog OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "analog",
+        "race",
+        "whoop",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/xer/xer_hdzero_osd.txt",
+      "hash": "7056f09716960eedb0684a8368821d9a41f7311eb1a01c433bf18ed7b9a7a26e",
+      "title": "xer | HDZero OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "hdzero",
+        "hd",
+        "race",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
     },
     {
       "fullPath": "presets/2026.6/osd/defaults.txt",
@@ -366,8 +430,8 @@
     },
     {
       "fullPath": "presets/2026.6/osd/xer/xer_analog_osd.txt",
-      "hash": "587ec096a33a442022d2b8d183ab1fa6220b0a4072f82228339db7d9a1e6916c",
-      "title": "xer analog OSD",
+      "hash": "c76b8d4811e1d644defb872cc81bed416d263df3e9b3e42f394c977f12fe44e6",
+      "title": "xer | Analog OSD",
       "firmware_version": [
         "2026.6"
       ],
@@ -385,8 +449,8 @@
     },
     {
       "fullPath": "presets/2026.6/osd/xer/xer_hdzero_osd.txt",
-      "hash": "96fe77824d5277e349a295230a525867337646a436fe3567d63716a239830981",
-      "title": "xer HDZero OSD",
+      "hash": "8855284547ac31dea42492aabd4012ec83b55afabc0cde47e5c25838bcab7270",
+      "title": "xer | HDZero OSD",
       "firmware_version": [
         "2026.6"
       ],
