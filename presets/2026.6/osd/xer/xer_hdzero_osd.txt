@@ -1,15 +1,15 @@
-#$ TITLE: xer | HDZero OSD
+#$ TITLE: xer | HDZ OSD
 #$ FIRMWARE_VERSION: 2026.6
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: osd, hdzero, hd, race, xer
+#$ KEYWORDS: osd, hdzero, hdz, hd, race, xer
 #$ AUTHOR: xer
 #$ PARSER: MARKED
-#$ DESCRIPTION: HDZero race OSD (5" Race and TT fleets).
+#$ DESCRIPTION: HDZ race OSD (5" Race and TT fleets).
 #$ DESCRIPTION:
 #$ DESCRIPTION: - Avg cell, LQ, TX power, timer, throttle, VTX channel, names, warnings, turtle arrow
 #$ DESCRIPTION: - Resets the OSD to defaults first
-#$ DESCRIPTION: - Set up the VTX with the official HDZero VTXs preset
+#$ DESCRIPTION: - Set up the VTX with the official "HDZero VTXs" preset
 #$ INCLUDE: presets/2026.6/osd/defaults.txt
 
 set osd_warn_bitmask = 286719
