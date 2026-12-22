@@ -1,0 +1,38 @@
+#$ TITLE: xer HDZero OSD
+#$ FIRMWARE_VERSION: 2026.6
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: osd, hdzero, hd, race, xer
+#$ AUTHOR: xer
+#$ DESCRIPTION: xer's HDZero race OSD, as used on the 5" race (HDZero Halo) and TT fleets.
+#$ DESCRIPTION: Shows average cell voltage, Wh drawn, link quality, TX power, timer, throttle, VTX channel, craft and pilot name and the turtle arrow.
+#$ DESCRIPTION: The TT option adds battery voltage, RSSI dBm, RSNR and ESC temperature, and moves a few elements to fit.
+#$ DESCRIPTION: Resets the OSD to 2026.6 defaults first, so any elements not listed here are turned off. Set up the HDZero VTX itself with the xer VTX: HDZero preset.
+#$ INCLUDE: presets/2026.6/osd/defaults.txt
+
+set osd_warn_bitmask = 811007
+set osd_rssi_dbm_alarm = -95
+set osd_tim2 = 1553
+set osd_link_quality_pos = 2080
+set osd_link_tx_power_pos = 2112
+set osd_tim_2_pos = 2592
+set osd_throttle_pos = 2560
+set osd_vtx_channel_pos = 2048
+set osd_wh_drawn_pos = 1578
+set osd_craft_name_pos = 3600
+set osd_pilot_name_pos = 3631
+set osd_avg_cell_voltage_pos = 3084
+set osd_flip_arrow_pos = 2457
+set osd_stat_bitmask = 1879782052
+
+#$ OPTION BEGIN (UNCHECKED): TT layout (adds voltage, RSSI dBm, RSNR, ESC temp)
+    set osd_warn_bitmask = 286719
+    set osd_vbat_pos = 480
+    set osd_rssi_dbm_pos = 96
+    set osd_rsnr_pos = 128
+    set osd_esc_tmp_pos = 1548
+    set osd_wh_drawn_pos = 1515
+    set osd_craft_name_pos = 3599
+    set osd_warnings_pos = 14804
+    set osd_flip_arrow_pos = 2489
+#$ OPTION END

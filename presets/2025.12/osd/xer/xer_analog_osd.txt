@@ -1,0 +1,27 @@
+#$ TITLE: xer analog OSD
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: osd, analog, race, whoop, xer
+#$ AUTHOR: xer
+#$ DESCRIPTION: xer's analog race OSD, as used on the Analog 65 fleet (BETAFPV G473 whoops).
+#$ DESCRIPTION: Shows battery voltage, current, link quality, TX power, RSSI dBm, timers, throttle, flight mode, VTX channel, craft and pilot name, warnings and the turtle arrow.
+#$ DESCRIPTION: Resets the OSD to 2025.12 defaults first, so any elements not listed here are turned off.
+#$ INCLUDE: presets/2025.12/osd/defaults.txt
+
+set osd_tim2 = 2577
+set osd_vbat_pos = 2104
+set osd_link_quality_pos = 2080
+set osd_link_tx_power_pos = 2112
+set osd_rssi_dbm_pos = 193
+set osd_tim_1_pos = 385
+set osd_tim_2_pos = 2432
+set osd_flymode_pos = 377
+set osd_throttle_pos = 2400
+set osd_vtx_channel_pos = 2048
+set osd_current_pos = 405
+set osd_craft_name_pos = 2426
+set osd_pilot_name_pos = 2459
+set osd_warnings_pos = 14602
+set osd_flip_arrow_pos = 2286
+set osd_stat_bitmask = 1879061156

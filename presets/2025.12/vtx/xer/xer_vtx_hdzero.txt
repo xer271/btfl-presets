@@ -1,0 +1,42 @@
+#$ TITLE: xer VTX: HDZero
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ CATEGORY: VTX
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: vtx, vtx table, hdzero, pit mode, halo, xer
+#$ AUTHOR: xer
+#$ DESCRIPTION: HDZero VTX table (25 and 200 mW) as used on xer's HD quads (HDZero Halo, TT, HDZero AIO).
+#$ DESCRIPTION: Sets the HD OSD canvas and turns off colored warnings, which HDZero can't show.
+#$ DESCRIPTION: Optional: a 3-position pit switch on AUX4 (low = 25 mW, middle = pit, high = 25 mW) and a Raceband 1 / 25 mW start-up channel.
+#$ DESCRIPTION: The VTX UART is not set here: built-in HDZero VTXs don't need it, and other boards differ.
+#$ DISCLAIMER: All previous VTX table settings will be reset.
+#$ INCLUDE_DISCLAIMER: misc/disclaimer/en/vtxtable.txt
+#$ INCLUDE: presets/4.3/vtx/defaults_vtx_tables.txt
+
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+
+set vcd_video_system = HD
+set displayport_msp_fonts = 0,0,0,0
+
+#$ OPTION BEGIN (UNCHECKED): Pit switch on AUX4 (3 positions)
+    vtx 0 3 0 0 1 900 1200
+    vtx 1 3 0 0 3 1200 1600
+    vtx 2 3 0 0 1 1600 2100
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Start on Raceband 1 at 25 mW
+    set vtx_band = 5
+    set vtx_channel = 1
+    set vtx_power = 1
+    set vtx_freq = 5658
+#$ OPTION END
