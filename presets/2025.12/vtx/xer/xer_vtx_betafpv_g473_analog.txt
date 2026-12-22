@@ -1,0 +1,54 @@
+#$ TITLE: xer VTX: BETAFPV G473 analog
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ CATEGORY: VTX
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: vtx, vtx table, analog, betafpv, g473, air65, meteor65, pit mode, xer
+#$ AUTHOR: xer
+#$ DESCRIPTION: VTX table for the built-in analog VTX on BETAFPV G473 whoop boards, as used on xer's Analog 65 fleet.
+#$ DESCRIPTION: 25, 100, 200 and 400 mW plus a PIT power level. The L band matches what these boards report (5362 to 5621 MHz).
+#$ DESCRIPTION: Sets the VTX port to SmartAudio. UART2 is the board default and what xer's Analog 65 quads use; pick another port only if your board differs. Picking a port doesn't clear SmartAudio from UART2.
+#$ DESCRIPTION: Optional: a 3-position pit switch on AUX4, middle = PIT, with low and high at 25 mW, or low 25 mW and high 400 mW.
+#$ DISCLAIMER: All previous VTX table settings will be reset.
+#$ INCLUDE_DISCLAIMER: misc/disclaimer/en/vtxtable.txt
+#$ INCLUDE: presets/4.3/vtx/defaults_vtx_tables.txt
+
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A FACTORY 5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B FACTORY 5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E FACTORY 5705 5685 5665 5645 5885 5905 5925 5945
+vtxtable band 4 FATSHARK F FACTORY 5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R FACTORY 5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWRACE  L FACTORY 5362 5399 5436 5473 5510 5547 5584 5621
+vtxtable powerlevels 5
+vtxtable powervalues 1 2 3 4 0
+vtxtable powerlabels 25 100 200 400 PIT
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Pit switch on AUX4 (3 positions)
+    #$ OPTION BEGIN (UNCHECKED): Low 25 mW, middle pit, high 25 mW
+        vtx 0 3 0 0 1 900 1300
+        vtx 1 3 0 0 5 1300 1700
+        vtx 2 3 0 0 1 1700 2100
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Low 25 mW, middle pit, high 400 mW
+        vtx 0 3 0 0 1 900 1300
+        vtx 1 3 0 0 5 1300 1700
+        vtx 2 3 0 0 4 1700 2100
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) VTX port (SmartAudio)
+    #$ OPTION BEGIN (UNCHECKED): UART1
+        serial UART1 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): UART2 (board default)
+        serial UART2 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): UART3 (receiver port by default)
+        serial UART3 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): UART4
+        serial UART4 2048 115200 57600 0 115200
+    #$ OPTION END
+#$ OPTION_GROUP END

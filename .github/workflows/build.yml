@@ -1,7 +1,9 @@
 name: 'Deployment'
 
 on:
-  pull_request_target:
+  # Fork change: GitHub blocks pull_request_target on public repos by default (Dec 2026).
+  # This fork has no secrets or deploy, so plain pull_request is enough.
+  pull_request:
     branches:
       - master
   push:
