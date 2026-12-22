@@ -7,7 +7,8 @@
 #$ AUTHOR: xer
 #$ DESCRIPTION: VTX table for the built-in analog VTX on BETAFPV G473 whoop boards, as used on xer's Analog 65 fleet.
 #$ DESCRIPTION: 25, 100, 200 and 400 mW plus a PIT power level. The L band matches what these boards report (5362 to 5621 MHz).
-#$ DESCRIPTION: Optional: a pit switch on AUX4 (low and middle = PIT, high = 25 mW) and a Raceband 8 / 25 mW start-up channel.
+#$ DESCRIPTION: Sets the VTX port to SmartAudio. UART2 is the board default and what xer's Analog 65 quads use; pick another port only if your board differs. Picking a port doesn't clear SmartAudio from UART2.
+#$ DESCRIPTION: Optional: a pit switch on AUX4 (low and middle = PIT power level, high = 25 mW).
 #$ DISCLAIMER: All previous VTX table settings will be reset.
 #$ INCLUDE_DISCLAIMER: misc/disclaimer/en/vtxtable.txt
 #$ INCLUDE: presets/4.3/vtx/defaults_vtx_tables.txt
@@ -29,9 +30,17 @@ vtxtable powerlabels 25 100 200 400 PIT
     vtx 1 3 0 0 1 1600 2100
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): Start on Raceband 8 at 25 mW
-    set vtx_band = 5
-    set vtx_channel = 8
-    set vtx_power = 1
-    set vtx_freq = 5917
-#$ OPTION END
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) VTX port (SmartAudio)
+    #$ OPTION BEGIN (UNCHECKED): UART1
+        serial UART1 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): UART2 (board default)
+        serial UART2 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): UART3 (receiver port by default)
+        serial UART3 2048 115200 57600 0 115200
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): UART4
+        serial UART4 2048 115200 57600 0 115200
+    #$ OPTION END
+#$ OPTION_GROUP END

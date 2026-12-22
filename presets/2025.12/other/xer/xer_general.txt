@@ -5,7 +5,7 @@
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: beeper, pilot name, props out, debug, xer
 #$ AUTHOR: xer
-#$ DESCRIPTION: The small settings xer sets on every quad: pilot name, quiet beepers, props-out motor direction, FFT debug for blackbox, cell voltage telemetry and RC smoothing.
+#$ DESCRIPTION: The small settings xer sets on every quad: pilot name, quiet beepers, props-out motor direction, FFT debug for blackbox and cell voltage telemetry.
 #$ DESCRIPTION: Each part is a separate option, so untick anything a given quad shouldn't get.
 #$ DESCRIPTION: Props out (yaw motors reversed) changes which way the quad yaws. Check motor direction before flying.
 #$ FORCE_OPTIONS_REVIEW: TRUE
@@ -82,9 +82,4 @@
 
 #$ OPTION BEGIN (CHECKED): Send cell voltage in telemetry
     set report_cell_voltage = ON
-#$ OPTION END
-
-#$ OPTION BEGIN (CHECKED): RC smoothing auto factor 25
-    set rc_smoothing_auto_factor = 25
-    set rc_smoothing_auto_factor_throttle = 25
 #$ OPTION END

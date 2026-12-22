@@ -7,7 +7,7 @@
 #$ AUTHOR: xer
 #$ DESCRIPTION: xer's switch layout, shared by every quad in the fleet.
 #$ DESCRIPTION: AUX1 high = Arm, AUX2 high = Beeper, AUX3 middle = Turtle (flip over after crash).
-#$ DESCRIPTION: Optional AUX4 extras: Air Mode (analog whoops) or USER1 on high and low (HDZero Halo).
+#$ DESCRIPTION: Optional: USER1 on AUX4 high and low (HDZero Halo).
 #$ DESCRIPTION: The VTX pit switch on AUX4 lives in the xer VTX presets.
 #$ DESCRIPTION: Uses mode slots 0 to 4. Check the Modes tab afterwards for leftover ranges in other slots.
 
@@ -15,17 +15,7 @@ aux 0 0 0 1700 2100 0 0
 aux 1 13 1 1700 2100 0 0
 aux 2 35 2 1300 1700 0 0
 
-#$ OPTION BEGIN (UNCHECKED): Arm and Beeper from 1600 instead of 1700 (UDL)
-    aux 0 0 0 1600 2100 0 0
-    aux 1 13 1 1600 2100 0 0
+#$ OPTION BEGIN (UNCHECKED): USER1 on AUX4 high and low (HDZero Halo)
+    aux 3 40 3 1700 2100 0 0
+    aux 4 40 3 900 1300 0 0
 #$ OPTION END
-
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) AUX4 extras
-    #$ OPTION BEGIN (UNCHECKED): Air Mode on AUX4 high (Analog 65)
-        aux 3 28 3 1700 2100 0 0
-    #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): USER1 on AUX4 high and low (HDZero Halo)
-        aux 3 40 3 1700 2100 0 0
-        aux 4 40 3 900 1300 0 0
-    #$ OPTION END
-#$ OPTION_GROUP END
