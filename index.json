@@ -133,10 +133,299 @@
     }
   },
   "uniqueValues": {
-    "firmware_version": [],
-    "category": [],
-    "author": [],
-    "keywords": []
+    "firmware_version": [
+      "2025.12",
+      "2026.12",
+      "2026.6",
+      "4.3",
+      "4.4",
+      "4.5"
+    ],
+    "category": [
+      "MODES",
+      "OSD",
+      "OTHER",
+      "RATES",
+      "VTX"
+    ],
+    "author": [
+      "Betaflight",
+      "xer"
+    ],
+    "keywords": [
+      "actual",
+      "air65",
+      "analog",
+      "arm",
+      "aux",
+      "beeper",
+      "betafpv",
+      "clear",
+      "debug",
+      "defaults",
+      "g473",
+      "hd",
+      "hdzero",
+      "meteor65",
+      "modes",
+      "OSD",
+      "pilot name",
+      "pit mode",
+      "props out",
+      "race",
+      "racing",
+      "rates",
+      "reset",
+      "switches",
+      "turtle",
+      "vtx",
+      "vtx table",
+      "vtxtable",
+      "whoop",
+      "xer"
+    ]
   },
-  "presets": []
+  "presets": [
+    {
+      "fullPath": "presets/2025.12/modes/xer/xer_modes.txt",
+      "hash": "bf6bdf2c7418427cc148fa7a3802606a6f679b39ec8be0385812415954b86e6b",
+      "title": "xer modes",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "MODES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "modes",
+        "switches",
+        "aux",
+        "arm",
+        "turtle",
+        "beeper",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/osd/defaults.txt",
+      "hash": "6802478514f9dddd6f736e466d7427c2cbb28f7d1ecd277f709b7806c749b7da",
+      "title": "Default 2025.12 OSD settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "OSD"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/osd/xer/xer_analog_osd.txt",
+      "hash": "7c1d794afb136c95afb92bbc774aee6a756582a02df50480a56c636a19194329",
+      "title": "xer analog OSD",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "analog",
+        "race",
+        "whoop",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/osd/xer/xer_hdzero_osd.txt",
+      "hash": "bf9f9acd61788b9baa98763393466fce5336ccde04456452100de3b0b52cbf11",
+      "title": "xer HDZero OSD",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "hdzero",
+        "hd",
+        "race",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/xer/xer_general.txt",
+      "hash": "9da94e8c40fbdde469c275255e5b791e67e4d62b4a2d1f97d515e11eb36315d4",
+      "title": "xer general setup",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "beeper",
+        "pilot name",
+        "props out",
+        "debug",
+        "xer"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/rates/defaults.txt",
+      "hash": "cfe1b576b4077ceb70d6a33dacd0dc8360aea03710595b25182919f5a293d1cc",
+      "title": "Default rates",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "RATES",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "rates",
+        "actual"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/rates/xer/xer_race_rates.txt",
+      "hash": "fa94953e92eb605d89fd9d9ecb27826e809b3616ce0291ad8c0ca42b6da28c47",
+      "title": "xer race rates",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "racing",
+        "rates",
+        "actual",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_g473_analog.txt",
+      "hash": "17d7f536e3bc94a4475d0b80b2e932485aed2ad3052cdcbb0120074638ac1ce5",
+      "title": "xer VTX: BETAFPV G473 analog",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "VTX",
+      "status": "COMMUNITY",
+      "keywords": [
+        "vtx",
+        "vtx table",
+        "analog",
+        "betafpv",
+        "g473",
+        "air65",
+        "meteor65",
+        "pit mode",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 1000000
+    },
+    {
+      "fullPath": "presets/2026.6/osd/defaults.txt",
+      "hash": "9ce1c1dbcaf9e8565112d17c57d1d3d5ae3a297f6dfa88415bdede9b2edb2713",
+      "title": "Default 2026.6 OSD settings",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OSD",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "OSD"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/osd/xer/xer_analog_osd.txt",
+      "hash": "587ec096a33a442022d2b8d183ab1fa6220b0a4072f82228339db7d9a1e6916c",
+      "title": "xer analog OSD",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "analog",
+        "race",
+        "whoop",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/osd/xer/xer_hdzero_osd.txt",
+      "hash": "96fe77824d5277e349a295230a525867337646a436fe3567d63716a239830981",
+      "title": "xer HDZero OSD",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "hdzero",
+        "hd",
+        "race",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/4.3/vtx/defaults_vtx_tables.txt",
+      "hash": "91671b6d29ec0a2c52b5934821173da9084b4f0742adcbf15d12f19e63bf046b",
+      "title": "Default 4.3 VTX table settings",
+      "firmware_version": [
+        "4.3",
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6",
+        "2026.12"
+      ],
+      "category": "VTX",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "clear",
+        "vtx",
+        "vtxtable"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 1000000
+    }
+  ]
 }
