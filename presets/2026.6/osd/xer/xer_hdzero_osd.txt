@@ -8,6 +8,7 @@
 #$ DESCRIPTION: HDZ race OSD (5" Race and TT fleets).
 #$ DESCRIPTION:
 #$ DESCRIPTION: - Avg cell, LQ, TX power, timer, throttle, VTX channel, names, warnings, turtle arrow
+#$ DESCRIPTION: - Pick the craft name length to right-align it
 #$ DESCRIPTION: - Resets the OSD to defaults first
 #$ DESCRIPTION: - Set up the VTX with the official "HDZero VTXs" preset
 #$ INCLUDE: presets/2026.6/osd/defaults.txt
@@ -20,9 +21,32 @@ set osd_link_tx_power_pos = 2112
 set osd_tim_2_pos = 2592
 set osd_throttle_pos = 2560
 set osd_vtx_channel_pos = 2048
-set osd_craft_name_pos = 3599
 set osd_pilot_name_pos = 3631
 set osd_warnings_pos = 14804
 set osd_avg_cell_voltage_pos = 3084
 set osd_flip_arrow_pos = 2489
 set osd_stat_bitmask = 1879782052
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Craft name length
+    #$ OPTION BEGIN (UNCHECKED): 2 characters
+        set osd_craft_name_pos = 3600
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): 3 characters
+        set osd_craft_name_pos = 3599
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 4 characters
+        set osd_craft_name_pos = 3598
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 5 characters
+        set osd_craft_name_pos = 3597
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 6 characters
+        set osd_craft_name_pos = 3596
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 7 characters
+        set osd_craft_name_pos = 3595
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 8 characters
+        set osd_craft_name_pos = 3594
+    #$ OPTION END
+#$ OPTION_GROUP END
