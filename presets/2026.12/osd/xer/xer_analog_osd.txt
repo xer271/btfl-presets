@@ -25,13 +25,13 @@ set osd_flip_arrow_pos = 2286
 set osd_stat_bitmask = 1879061156
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Craft name length
-    #$ OPTION BEGIN (UNCHECKED): 2 characters
+    #$ OPTION BEGIN (CHECKED): 2 characters
         set osd_craft_name_pos = 2428
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): 3 characters
         set osd_craft_name_pos = 2427
     #$ OPTION END
-    #$ OPTION BEGIN (CHECKED): 4 characters
+    #$ OPTION BEGIN (UNCHECKED): 4 characters
         set osd_craft_name_pos = 2426
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): 5 characters
