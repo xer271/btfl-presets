@@ -9,6 +9,7 @@
 #$ PARSER: MARKED
 #$ DESCRIPTION: Small settings for every quad. Untick what a quad shouldn't get.
 #$ DESCRIPTION:
+#$ DESCRIPTION: - Cell max 4.40 V, for LiHV
 #$ DESCRIPTION: - **Props out** reverses motor direction. Check before flying.
 #$ FORCE_OPTIONS_REVIEW: TRUE
 
@@ -57,4 +58,8 @@
 
 #$ OPTION BEGIN (CHECKED): Cell voltage telemetry
     set report_cell_voltage = ON
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Cell max 4.40 V
+    set vbat_max_cell_voltage = 440
 #$ OPTION END
