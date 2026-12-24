@@ -233,7 +233,7 @@
     },
     {
       "fullPath": "presets/2025.12/osd/xer/xer_analog_osd.txt",
-      "hash": "62a1611d2b098456725a09c7b8f3e54db70db3250ec2cfb854085dc0bd9edb76",
+      "hash": "55ef4cc5dbabe4744d2fff99d439f560f8b094aba8e1c0af2f2aaa6037cfe1eb",
       "title": "xer | Analog OSD",
       "firmware_version": [
         "2025.12"
@@ -252,7 +252,7 @@
     },
     {
       "fullPath": "presets/2025.12/osd/xer/xer_hdzero_osd.txt",
-      "hash": "951b3f0e5edf0855f9c705011c7b9893df52100452215d7a1b1a270cdb4e50e8",
+      "hash": "beb248f503143ddae7c156f47dbfe572d284591736970ce4cbd49ecf798bf124",
       "title": "xer | HDZ OSD",
       "firmware_version": [
         "2025.12"
@@ -380,7 +380,7 @@
     },
     {
       "fullPath": "presets/2026.12/osd/xer/xer_analog_osd.txt",
-      "hash": "90045355d1b592892edae8a0ca56da41a20bc7d91d96913d2ae739de4a23ed92",
+      "hash": "7a8a202ce70652c7ac55e12c70351a99064bd8c85377b4aff85e168c09c15adc",
       "title": "xer | Analog OSD",
       "firmware_version": [
         "2026.12"
@@ -399,7 +399,7 @@
     },
     {
       "fullPath": "presets/2026.12/osd/xer/xer_hdzero_osd.txt",
-      "hash": "d310a7f90bb7d7f590755287d66c0db99f7020e7c94f61cd60ae11e6f9bf1e7b",
+      "hash": "3ea088a3007faaef734d4aaf5f0d33f7c66c8c640a392ffbce22602dc87c9128",
       "title": "xer | HDZ OSD",
       "firmware_version": [
         "2026.12"
@@ -437,7 +437,7 @@
     },
     {
       "fullPath": "presets/2026.6/osd/xer/xer_analog_osd.txt",
-      "hash": "c76b8d4811e1d644defb872cc81bed416d263df3e9b3e42f394c977f12fe44e6",
+      "hash": "21773f5c350430698d7e19cb8fca346da1186fa6d7572a9be6e009ea073dce63",
       "title": "xer | Analog OSD",
       "firmware_version": [
         "2026.6"
@@ -456,7 +456,7 @@
     },
     {
       "fullPath": "presets/2026.6/osd/xer/xer_hdzero_osd.txt",
-      "hash": "1270a6f435a541d35382a1553cb2785fd504a03df8619ed6742f551347b6f7ce",
+      "hash": "d4f0c27cb004ed37b073a02ef2cc18ada2ace363f54a9356dc2a4fc4ff84921b",
       "title": "xer | HDZ OSD",
       "firmware_version": [
         "2026.6"
