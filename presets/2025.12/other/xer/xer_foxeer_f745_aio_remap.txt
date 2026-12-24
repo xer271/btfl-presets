@@ -1,0 +1,20 @@
+#$ TITLE: xer | Foxeer F745 AIO Remap
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: foxeer, f745, aio, remap, resource, led strip, tt, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: LED strip remap for the Foxeer F745 AIO V4 on the TT quads.
+#$ DESCRIPTION:
+#$ DESCRIPTION: - LED strip moved to pin B10, with its timer and DMA set to match
+#$ DESCRIPTION: - Pin A08 freed
+#$ WARNING: For the Foxeer F745 AIO V4 only. A wrong pin remap can stop the LED strip or other outputs from working.
+
+resource LED_STRIP 1 B10
+timer B10 AF1
+timer A08 NONE
+dma pin B10 0
+dma pin A08 NONE
