@@ -142,10 +142,12 @@
       "4.5"
     ],
     "category": [
+      "BNF",
       "MODES",
       "OSD",
       "OTHER",
       "RATES",
+      "TUNE",
       "VTX"
     ],
     "author": [
@@ -154,7 +156,11 @@
     ],
     "keywords": [
       "4in1",
+      "5 inch",
+      "5\"",
+      "65mm",
       "actual",
+      "aio",
       "air",
       "air65",
       "analog",
@@ -165,11 +171,18 @@
       "clear",
       "debug",
       "defaults",
+      "f745",
+      "filters",
+      "foxeer",
       "freestyle",
       "g473",
+      "gamma",
+      "halo",
       "hd",
       "hdz",
       "hdzero",
+      "kaack",
+      "led strip",
       "meteor65",
       "modes",
       "OSD",
@@ -179,9 +192,16 @@
       "race",
       "racing",
       "rates",
+      "remap",
       "reset",
+      "resource",
       "switches",
+      "tdog",
+      "tiny trainer",
+      "tt",
+      "tune",
       "turtle",
+      "udl",
       "vtx",
       "vtx table",
       "vtxtable",
@@ -190,6 +210,100 @@
     ]
   },
   "presets": [
+    {
+      "fullPath": "presets/2025.12/bnf/xer/xer_5in_race.txt",
+      "hash": "503bcc40e1dbcbed5f1047fe1aa29e228285ca25e2fe97821307decad3a2e6b3",
+      "title": "xer | 5in Race",
+      "firmware_version": [
+        "2025.12",
+        "2026.6",
+        "2026.12"
+      ],
+      "category": "BNF",
+      "status": "COMMUNITY",
+      "keywords": [
+        "5 inch",
+        "5\"",
+        "race",
+        "hdzero",
+        "hdz",
+        "halo",
+        "xer"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/bnf/xer/xer_analog_65.txt",
+      "hash": "7d90219010152932cbab1aff37d237937aae2351192078799d0bffa42e5278c5",
+      "title": "xer | Analog 65",
+      "firmware_version": [
+        "2025.12",
+        "2026.6",
+        "2026.12"
+      ],
+      "category": "BNF",
+      "status": "COMMUNITY",
+      "keywords": [
+        "analog",
+        "65mm",
+        "whoop",
+        "betafpv",
+        "air",
+        "4in1",
+        "g473",
+        "xer"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/bnf/xer/xer_tt.txt",
+      "hash": "ccfd381d111d9fd57f39565a839073ac8813daca5caeebc24bdfdb4975d66b31",
+      "title": "xer | TT",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "BNF",
+      "status": "COMMUNITY",
+      "keywords": [
+        "tt",
+        "tiny trainer",
+        "hdzero",
+        "hdz",
+        "foxeer",
+        "f745",
+        "gamma",
+        "xer"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/bnf/xer/xer_udl.txt",
+      "hash": "874eb90ec09bb2d95448f794ea475fb95db9f9ccd993cff677a4b9b304c3b9dc",
+      "title": "xer | UDL",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "BNF",
+      "status": "COMMUNITY",
+      "keywords": [
+        "udl",
+        "whoop",
+        "betafpv",
+        "air",
+        "g473",
+        "kaack",
+        "xer"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
     {
       "fullPath": "presets/2025.12/modes/xer/xer_modes.txt",
       "hash": "d1cba32d9fdc606d6cfdb9c5a1b8aa0458488efd15197c2b4118013ee1daeaae",
@@ -271,6 +385,30 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2025.12/other/xer/xer_foxeer_f745_aio_remap.txt",
+      "hash": "8c6ea57caaab6f12e81366b34ed5b19b33a6a3a9caad9b7f9ad18b4f513ca952",
+      "title": "xer | Foxeer F745 AIO Remap",
+      "firmware_version": [
+        "2025.12",
+        "2026.6",
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "foxeer",
+        "f745",
+        "aio",
+        "remap",
+        "resource",
+        "led strip",
+        "tt",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/other/xer/xer_general.txt",
       "hash": "ddb2b672040d5a387b06ba42542456e5102c1f1bf35bd55fe5af488584d101fd",
       "title": "xer | General Setup",
@@ -332,6 +470,28 @@
       ],
       "author": "xer",
       "priority": 10000
+    },
+    {
+      "fullPath": "presets/2025.12/tune/xer/xer_tdog.txt",
+      "hash": "0b8f479eae0b404713cd229d0a84193d74b61ee3eff1f7c6c343442fbf9dc3b3",
+      "title": "xer | tdog Tune",
+      "firmware_version": [
+        "2025.12",
+        "2026.6",
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "tdog",
+        "tune",
+        "filters",
+        "whoop",
+        "65mm",
+        "xer"
+      ],
+      "author": "xer",
+      "priority": 1000000000000
     },
     {
       "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_air_4in1.txt",
