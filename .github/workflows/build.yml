@@ -1,5 +1,7 @@
-name: 'Deployment'
+name: 'Check presets'
 
+# Fork version of upstream's Deployment workflow: only the checker runs here.
+# Deploying to Cloudflare is betaflight's own hosting, so that job was removed.
 on:
   pull_request:
     branches:
@@ -9,10 +11,8 @@ on:
       - master
 
 jobs:
-  # Job 1: Build the code (no secrets here)
   build:
     permissions:
-      actions: read
       contents: read
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -20,7 +20,6 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
 
       - name: Setup node
@@ -29,44 +28,4 @@ jobs:
           node-version: 20
 
       - name: Run the checker script
-        if: github.ref != 'refs/heads/master' || github.repository_owner != 'betaflight'
         run: ./scripts/build.sh
-
-      - name: Run the checker, indexer and deployment script
-        if: github.ref == 'refs/heads/master' && github.repository_owner == 'betaflight' && github.event_name == 'push'
-        run: ./scripts/build.sh deploy
-
-      - name: Run the checker, indexer and deployment script (PR)
-        if: github.event_name == 'pull_request'
-        run: ./scripts/build.sh deploy
-
-      - name: Upload build artifact
-        if: (github.ref == 'refs/heads/master' && github.repository_owner == 'betaflight' && github.event_name == 'push') || github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
-        with:
-          name: dist-files
-          path: public
-          retention-days: 7
-
-  # Job 2: Deploy with secrets (pull request previews are deployed by preview.yml)
-  deploy:
-    needs: build
-    permissions:
-      actions: read
-      contents: read
-    runs-on: ubuntu-latest
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master' && github.repository_owner == 'betaflight'
-    timeout-minutes: 5
-    steps:
-      - name: Download build artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: dist-files
-          path: public
-
-      - name: Deploy to Cloudflare
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=${{ vars.CLOUDFLARE_PROJECT_NAME }} --branch=${{ github.ref_name }} --commit-dirty=true

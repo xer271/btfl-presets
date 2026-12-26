@@ -1,0 +1,52 @@
+name: 'Fork - publish index for Configurator'
+
+# Fork-only workflow. Betaflight Configurator loads a GitHub preset source from
+# raw.githubusercontent.com/<owner>/<repo>/<branch>/index.json, so the index must
+# be committed to the branch. Upstream builds it in CI and deploys it elsewhere,
+# and .gitignore excludes it, so this job force-adds it.
+#
+# Pushes made with GITHUB_TOKEN do not start new workflow runs, so this cannot loop.
+
+on:
+  push:
+    branches:
+      - testing
+  workflow_dispatch:
+
+concurrency:
+  group: fork-index
+  cancel-in-progress: true
+
+jobs:
+  index:
+    if: github.repository_owner != 'betaflight'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Setup node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 20
+
+      - name: Check presets
+        run: node indexer/check.js
+
+      - name: Build index
+        run: node indexer/indexer.js
+
+      - name: Commit index if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f index.json index_hash.txt
+          if git diff --cached --quiet; then
+            echo "Index unchanged."
+          else
+            git commit -m "Update preset index [skip ci]"
+            git push origin HEAD:${{ github.ref_name }}
+          fi
