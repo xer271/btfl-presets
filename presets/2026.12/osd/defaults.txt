@@ -4,6 +4,7 @@
 #$ STATUS: OFFICIAL
 #$ KEYWORDS: defaults, reset, OSD
 #$ AUTHOR: Betaflight
+#$ HIDDEN: true
 #$ DESCRIPTION: Resets the OSD values back to Betaflight 2026.12 defaults
 #$ DESCRIPTION: The OSD and custom text ports are kept
 #$ DISCUSSION: https://github.com/betaflight/firmware-presets/pull/628

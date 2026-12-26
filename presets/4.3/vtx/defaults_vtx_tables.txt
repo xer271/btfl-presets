@@ -9,6 +9,7 @@
 #$ STATUS: OFFICIAL
 #$ KEYWORDS: defaults, reset, clear, vtx, vtxtable
 #$ AUTHOR: Betaflight
+#$ HIDDEN: true
 #$ DESCRIPTION: Resets only the VTX table back to 4.X Defaults
 #$ DESCRIPTION: Only the checked settings will be reset
 
