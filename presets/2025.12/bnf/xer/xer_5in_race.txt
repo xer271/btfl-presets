@@ -11,9 +11,6 @@
 #$ DESCRIPTION:
 #$ DESCRIPTION: - HDZ Halo flight controller, 1480 mAh
 #$ DESCRIPTION: - Bidirectional DShot, USER1 drives the Halo pit pin
-#$ DESCRIPTION:
-#$ DESCRIPTION: - Apply on a fresh flash, then the common xer presets (rates, modes, general, OSD, VTX)
-#$ DESCRIPTION: - Tune and filters go to the current PID profile
 #$ WARNING: Made for the HDZero Halo flight controller. Motor order, ports and the tune are set for this hardware only.
 #$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
 #$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt

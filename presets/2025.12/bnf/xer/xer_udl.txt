@@ -10,9 +10,6 @@
 #$ DESCRIPTION: - BetaFPV Air 4in1 (BETAFPVG473)
 #$ DESCRIPTION: - DShot300 bidirectional, 12 pole 4533 kV motors, 450 mAh
 #$ DESCRIPTION: - Needs the KAACK 2025.12 build (github.com/limonspb/betaflight, KAACK-2025.12) for the spec logo
-#$ DESCRIPTION:
-#$ DESCRIPTION: - Apply on a fresh flash, then the common xer presets (rates, modes, general, OSD, VTX)
-#$ DESCRIPTION: - Tune and filters go to the current PID profile
 #$ WARNING: Made for the BetaFPV Air 4in1 (G473) running the KAACK build. Motor order, ports and the tune are set for this hardware only.
 #$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
 #$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt

@@ -11,9 +11,6 @@
 #$ DESCRIPTION: - TT spec: RPM limit 40500, 4533 kV 12 pole motors, spec pre-arm screen and logo
 #$ DESCRIPTION: - 12 LED strip, 550 mAh
 #$ DESCRIPTION: - Needs the KAACK 2025.12 build (github.com/limonspb/betaflight, KAACK-2025.12) for the spec logo
-#$ DESCRIPTION:
-#$ DESCRIPTION: - Apply on a fresh flash, then the common xer presets (rates, modes, general, OSD, VTX)
-#$ DESCRIPTION: - Tune and filters go to the current PID profile
 #$ WARNING: Made for the TT fleet (Foxeer F745 AIO V4 or HDZero Gamma). Motor order, ports and the tune are set for this hardware only.
 #$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
 #$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt

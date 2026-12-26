@@ -12,9 +12,6 @@
 #$ DESCRIPTION: - BetaFPV Air 4in1 (BETAFPVG473), 1S, pick the battery size
 #$ DESCRIPTION: - DShot300 bidirectional, 12 pole 31800 kV motors
 #$ DESCRIPTION: - Pick the throttle limit (all 4 rate profiles)
-#$ DESCRIPTION:
-#$ DESCRIPTION: - Apply on a fresh flash, then the common xer presets (rates, modes, general, OSD, VTX)
-#$ DESCRIPTION: - Tune and filters go to the current PID profile
 #$ WARNING: Made for the BetaFPV Air 4in1 (G473) on a 65mm whoop. Motor order, ports and the tune are set for this hardware only.
 #$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
 #$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt
