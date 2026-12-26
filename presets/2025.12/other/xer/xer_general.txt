@@ -9,8 +9,13 @@
 #$ PARSER: MARKED
 #$ DESCRIPTION: Small settings for every quad. Untick what a quad shouldn't get.
 #$ DESCRIPTION:
-#$ DESCRIPTION: - Cell max 4.40 V, for LiHV
+#$ DESCRIPTION: - Pilot name xer
+#$ DESCRIPTION: - Race beepers: RX lost and set, critical battery, startup, multi beeps
+#$ DESCRIPTION: - DShot beacon on RX lost and RX set
 #$ DESCRIPTION: - **Props out** reverses motor direction. Check before flying.
+#$ DESCRIPTION: - FFT debug mode, for blackbox noise checks
+#$ DESCRIPTION: - Cell voltage telemetry instead of pack voltage
+#$ DESCRIPTION: - Cell max 4.40 V, for LiHV
 #$ FORCE_OPTIONS_REVIEW: TRUE
 
 #$ OPTION BEGIN (CHECKED): Pilot name xer
