@@ -1,0 +1,104 @@
+#$ TITLE: xer | TT
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: BNF
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: tt, tiny trainer, hdzero, hdz, foxeer, f745, gamma, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: TT fleet (TT1, TT2, TTx on Foxeer F745 AIO, TT3 on HDZ Gamma).
+#$ DESCRIPTION:
+#$ DESCRIPTION: - Tick HDZ Gamma for TT3. For the Foxeer LED strip, also apply xer | Foxeer F745 AIO Remap
+#$ DESCRIPTION: - TT spec: RPM limit 40500, 4533 kV 12 pole motors, spec pre-arm screen and logo
+#$ DESCRIPTION: - 12 LED strip, 550 mAh
+#$ DESCRIPTION: - Needs the KAACK 2025.12 build (github.com/limonspb/betaflight, KAACK-2025.12) for the spec logo
+#$ WARNING: Made for the TT fleet (Foxeer F745 AIO V4 or HDZero Gamma). Motor order, ports and the tune are set for this hardware only.
+#$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
+#$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt
+#$ FORCE_OPTIONS_REVIEW: TRUE
+
+#$ OPTION BEGIN (UNCHECKED): HDZ Gamma (DShot300, 4k PID loop)
+    set motor_pwm_protocol = DSHOT300
+    set pid_process_denom = 2
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Spec logo
+    set osd_spec_logo_pos = 15407
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Hardware
+    set baro_hardware = NONE
+    set displayport_msp_fonts = 0,0,0,0
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Motors
+    set motor_kv = 4533
+    set dshot_bidir = ON
+    set motor_poles = 12
+    set rpm_limit = ON
+    set rpm_limit_value = 40500
+    set osd_show_spec_prearm = ON
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Filters
+    set gyro_lpf1_static_hz = 0
+    set dyn_notch_count = 1
+    set dyn_notch_q = 500
+    set dyn_notch_min_hz = 120
+    set dyn_notch_max_hz = 700
+    set rpm_filter_weights = 100,20,100
+    set rpm_filter_fade_range_hz = 100
+    set dterm_lpf1_dyn_expo = 10
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Tune
+    set rc_smoothing_auto_factor = 25
+    set rc_smoothing_auto_factor_throttle = 25
+    set iterm_relax_cutoff = 45
+    set iterm_windup = 85
+    set pidsum_limit_yaw = 1000
+    set throttle_boost = 7
+    set p_pitch = 42
+    set i_pitch = 86
+    set d_pitch = 53
+    set f_pitch = 137
+    set p_roll = 40
+    set i_roll = 82
+    set d_roll = 49
+    set f_roll = 132
+    set d_max_roll = 49
+    set d_max_pitch = 53
+    set feedforward_jitter_factor = 3
+    set feedforward_boost = 18
+    set dyn_idle_min_rpm = 60
+    set dyn_idle_p_gain = 35
+    set simplified_pids_mode = RP
+    set simplified_i_gain = 115
+    set simplified_d_gain = 165
+    set simplified_pi_gain = 90
+    set simplified_d_max_gain = 0
+    set simplified_feedforward_gain = 110
+    set simplified_pitch_d_gain = 95
+    set tpa_rate = 70
+    set tpa_breakpoint = 1250
+    set ez_landing_limit = 5
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Battery
+    set bat_capacity = 550
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): LEDs
+    set ledstrip_rainbow_delta = 11
+    led 0 0,6::CY:11
+    led 1 15,6::CY:11
+    led 2 14,7::CY:11
+    led 3 13,8::CY:11
+    led 4 12,9::CY:11
+    led 5 11,10::CY:11
+    led 6 0,5::CY:11
+    led 7 0,4::CY:11
+    led 8 0,3::CY:11
+    led 9 0,2::CY:11
+    led 10 0,1::CY:11
+    led 11 0,0::CY:11
+#$ OPTION END

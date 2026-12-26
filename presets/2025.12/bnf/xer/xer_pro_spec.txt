@@ -1,0 +1,124 @@
+#$ TITLE: xer | Pro Spec
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: BNF
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: pro spec, spec, 5 inch, 5", race, hdzero, hdz, skystars, f7, kaack, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: Pro Spec fleet (prospec).
+#$ DESCRIPTION:
+#$ DESCRIPTION: - SkyStars F7 HD Pro (SKYSTARSF7HDPRO), HDZ
+#$ DESCRIPTION: - Pro Spec: 6S, 1300 kV, RPM limit 13000, spec VTX table (25 / 200 mW)
+#$ DESCRIPTION: - 10 LED strip
+#$ DESCRIPTION: - Needs the KAACK 2025.12 build (github.com/limonspb/betaflight, KAACK-2025.12) for the spec logo
+#$ WARNING: Made for the SkyStars F7 HD Pro running the KAACK build. Motor order, ports and the tune are set for this hardware only.
+#$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
+#$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt
+#$ FORCE_OPTIONS_REVIEW: TRUE
+
+#$ OPTION BEGIN (CHECKED): Spec logo
+    set osd_spec_logo_pos = 15404
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Hardware
+    feature TELEMETRY
+    feature LED_STRIP
+    feature OSD
+    serial UART1 64 115200 57600 0 115200
+    serial UART6 131073 115200 57600 0 115200
+    set acc_hardware = NONE
+    set baro_hardware = NONE
+    set blackbox_disable_alt = ON
+    set blackbox_disable_acc = ON
+    set displayport_msp_fonts = 0,0,0,0
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Motors
+    set motor_kv = 1300
+    set dshot_bidir = ON
+    set rpm_limit = ON
+    set rpm_limit_value = 13000
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Filters
+    set gyro_lpf1_static_hz = 150
+    set gyro_lpf2_static_hz = 300
+    set gyro_lpf1_dyn_min_hz = 150
+    set gyro_lpf1_dyn_max_hz = 300
+    set dyn_notch_count = 2
+    set dyn_notch_max_hz = 550
+    set rpm_filter_weights = 100,50,100
+    set simplified_gyro_filter_multiplier = 60
+    set dterm_lpf1_dyn_min_hz = 90
+    set dterm_lpf1_dyn_max_hz = 180
+    set dterm_lpf1_static_hz = 90
+    set dterm_lpf2_static_hz = 180
+    set simplified_dterm_filter_multiplier = 120
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Tune
+    set rc_smoothing_auto_factor = 25
+    set rc_smoothing_auto_factor_throttle = 25
+    set anti_gravity_gain = 90
+    set iterm_relax_cutoff = 10
+    set iterm_windup = 85
+    set pidsum_limit = 1000
+    set pidsum_limit_yaw = 1000
+    set yaw_lowpass_hz = 125
+    set p_pitch = 75
+    set i_pitch = 87
+    set d_pitch = 89
+    set f_pitch = 229
+    set p_roll = 71
+    set i_roll = 83
+    set d_roll = 71
+    set f_roll = 220
+    set p_yaw = 71
+    set i_yaw = 83
+    set f_yaw = 220
+    set d_max_roll = 71
+    set d_max_pitch = 89
+    set thrust_linear = 20
+    set feedforward_jitter_factor = 3
+    set feedforward_boost = 18
+    set simplified_master_multiplier = 160
+    set simplified_i_gain = 65
+    set simplified_d_gain = 150
+    set simplified_d_max_gain = 0
+    set simplified_feedforward_gain = 115
+    set simplified_pitch_d_gain = 110
+    set ez_landing_limit = 5
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Battery
+    set force_battery_cell_count = 6
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): VTX table
+    vtxtable bands 6
+    vtxtable channels 8
+    vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+    vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+    vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+    vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+    vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+    vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+    vtxtable powerlevels 3
+    vtxtable powervalues 14 23 0
+    vtxtable powerlabels 25 200 0
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): LEDs
+    set ledstrip_rainbow_delta = 10
+    set ledstrip_rainbow_freq = 108
+    led 0 0,0::CY:11
+    led 1 1,0::CY:11
+    led 2 2,0::CY:11
+    led 3 3,0::CY:11
+    led 4 4,0::CY:11
+    led 5 5,0::CY:11
+    led 6 6,0::CY:11
+    led 7 7,0::CY:11
+    led 8 8,0::CY:11
+    led 9 9,0::CY:11
+#$ OPTION END

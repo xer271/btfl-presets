@@ -1,0 +1,97 @@
+#$ TITLE: xer | UDL
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: BNF
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: udl, whoop, betafpv, air, g473, kaack, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: UDL fleet (UDL, UDL1).
+#$ DESCRIPTION:
+#$ DESCRIPTION: - BetaFPV Air 4in1 (BETAFPVG473)
+#$ DESCRIPTION: - DShot300 bidirectional, 12 pole 4533 kV motors, 450 mAh
+#$ DESCRIPTION: - Needs the KAACK 2025.12 build (github.com/limonspb/betaflight, KAACK-2025.12) for the spec logo
+#$ WARNING: Made for the BetaFPV Air 4in1 (G473) running the KAACK build. Motor order, ports and the tune are set for this hardware only.
+#$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
+#$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt
+#$ FORCE_OPTIONS_REVIEW: TRUE
+
+#$ OPTION BEGIN (CHECKED): Spec logo
+    set osd_spec_logo_pos = 15407
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Hardware
+    feature TELEMETRY
+    feature LED_STRIP
+    feature OSD
+    serial UART2 0 115200 57600 0 115200
+    serial UART4 131073 115200 57600 0 115200
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Motors
+    set motor_kv = 4533
+    set dshot_bidir = ON
+    set motor_pwm_protocol = DSHOT300
+    set motor_poles = 12
+    set crashflip_rate = 0
+    set rpm_limit = ON
+    set rpm_limit_value = 32000
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Filters
+    set gyro_lpf1_static_hz = 0
+    set gyro_lpf2_static_hz = 450
+    set dyn_notch_count = 0
+    set gyro_lpf1_dyn_min_hz = 0
+    set gyro_lpf1_dyn_max_hz = 0
+    set simplified_gyro_filter_multiplier = 90
+    set rpm_filter_harmonics = 1
+    set rpm_filter_min_hz = 150
+    set rpm_filter_fade_range_hz = 120
+    set dterm_lpf1_type = BIQUAD
+    set dterm_lpf2_static_hz = 0
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Tune
+    set rc_smoothing_auto_factor = 25
+    set rc_smoothing_auto_factor_throttle = 25
+    set pid_process_denom = 2
+    set profile_name = bread
+    set anti_gravity_gain = 45
+    set iterm_relax_cutoff = 30
+    set iterm_windup = 85
+    set p_pitch = 82
+    set i_pitch = 29
+    set d_pitch = 71
+    set f_pitch = 168
+    set p_roll = 87
+    set i_roll = 31
+    set d_roll = 62
+    set f_roll = 180
+    set p_yaw = 87
+    set i_yaw = 31
+    set f_yaw = 180
+    set d_max_roll = 84
+    set d_max_pitch = 96
+    set feedforward_jitter_factor = 3
+    set feedforward_boost = 18
+    set dyn_idle_min_rpm = 94
+    set simplified_master_multiplier = 150
+    set simplified_i_gain = 20
+    set simplified_d_gain = 140
+    set simplified_pi_gain = 130
+    set simplified_pitch_pi_gain = 90
+    set tpa_breakpoint = 2000
+    set ez_landing_limit = 5
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Battery
+    set bat_capacity = 450
+    set vbat_min_cell_voltage = 320
+    set vbat_warning_cell_voltage = 335
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Blackbox
+    set blackbox_sample_rate = 1/2
+    set blackbox_disable_alt = ON
+    set blackbox_disable_rssi = ON
+#$ OPTION END

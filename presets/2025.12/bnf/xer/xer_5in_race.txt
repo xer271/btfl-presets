@@ -1,0 +1,78 @@
+#$ TITLE: xer | 5in Race
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: BNF
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: 5 inch, 5", race, hdzero, hdz, halo, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: 5" race fleet (B3, B5).
+#$ DESCRIPTION:
+#$ DESCRIPTION: - HDZ Halo flight controller, 1480 mAh
+#$ DESCRIPTION: - Bidirectional DShot, USER1 drives the Halo pit pin
+#$ WARNING: Made for the HDZero Halo flight controller. Motor order, ports and the tune are set for this hardware only.
+#$ INCLUDE_WARNING: misc/warnings/en/dshot.txt
+#$ INCLUDE_WARNING: misc/warnings/en/rpm_filters.txt
+#$ FORCE_OPTIONS_REVIEW: TRUE
+
+#$ OPTION BEGIN (CHECKED): Hardware
+    set displayport_msp_fonts = 0,0,0,0
+    set pinio_config = 1,0,0,0
+    set pinio_box = 40,0,0,0
+    resource PINIO 1 E03
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Motors
+    set dshot_bidir = ON
+    set motor_kv = 2110
+    set rpm_limit = ON
+    set rpm_limit_value = 28000
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Filters
+    set gyro_lpf1_static_hz = 0
+    set dyn_notch_count = 1
+    set dyn_notch_q = 500
+    set dyn_notch_max_hz = 650
+    set gyro_lpf1_dyn_min_hz = 0
+    set rpm_filter_weights = 100,20,100
+    set rpm_filter_fade_range_hz = 100
+    set dterm_lpf1_dyn_expo = 7
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Tune
+    set profile_name = karate
+    set iterm_relax_cutoff = 45
+    set throttle_boost = 2
+    set p_pitch = 41
+    set i_pitch = 86
+    set d_pitch = 27
+    set f_pitch = 137
+    set p_roll = 38
+    set i_roll = 78
+    set d_roll = 25
+    set f_roll = 125
+    set d_max_roll = 31
+    set d_max_pitch = 34
+    set d_max_gain = 37
+    set d_max_advance = 20
+    set thrust_linear = 20
+    set feedforward_jitter_factor = 3
+    set dyn_idle_min_rpm = 40
+    set dyn_idle_p_gain = 35
+    set simplified_pids_mode = RP
+    set simplified_i_gain = 115
+    set simplified_d_gain = 85
+    set simplified_pi_gain = 85
+    set simplified_d_max_gain = 75
+    set simplified_feedforward_gain = 105
+    set simplified_pitch_d_gain = 95
+    set simplified_pitch_pi_gain = 105
+    set tpa_rate = 70
+    set tpa_breakpoint = 1250
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Battery
+    set bat_capacity = 1480
+#$ OPTION END

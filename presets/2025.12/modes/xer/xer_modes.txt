@@ -1,0 +1,22 @@
+#$ TITLE: xer | Modes
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: modes, switches, aux, arm, turtle, beeper, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: - AUX1 high: Arm
+#$ DESCRIPTION: - AUX2 high: Beeper
+#$ DESCRIPTION: - AUX3 middle: Turtle
+#$ DESCRIPTION: - Option: USER1 on AUX4 high and low (HDZ Halo pit)
+
+aux 0 0 0 1700 2100 0 0
+aux 1 13 1 1700 2100 0 0
+aux 2 35 2 1300 1700 0 0
+
+#$ OPTION BEGIN (UNCHECKED): USER1 pit on AUX4
+    aux 3 40 3 1700 2100 0 0
+    aux 4 40 3 900 1300 0 0
+#$ OPTION END

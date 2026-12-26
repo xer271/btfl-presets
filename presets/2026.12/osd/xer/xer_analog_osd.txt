@@ -1,0 +1,49 @@
+#$ TITLE: xer | Analog OSD
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: osd, analog, race, whoop, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: Analog race OSD (Analog 65 fleet).
+#$ DESCRIPTION:
+#$ DESCRIPTION: - Voltage, LQ, TX power, timer, throttle, VTX channel, names, warnings, turtle arrow
+#$ DESCRIPTION: - Pick the craft name length to right-align it
+#$ DESCRIPTION: - Resets the OSD to defaults first
+#$ INCLUDE: presets/2026.12/osd/defaults.txt
+
+set osd_tim2 = 2577
+set osd_vbat_pos = 2104
+set osd_link_quality_pos = 2080
+set osd_link_tx_power_pos = 2112
+set osd_tim_2_pos = 2432
+set osd_throttle_pos = 2400
+set osd_vtx_channel_pos = 2048
+set osd_pilot_name_pos = 2459
+set osd_warnings_pos = 14602
+set osd_flip_arrow_pos = 2286
+set osd_stat_bitmask = 1879061156
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Craft name length
+    #$ OPTION BEGIN (CHECKED): 2 characters
+        set osd_craft_name_pos = 2428
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 3 characters
+        set osd_craft_name_pos = 2427
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 4 characters
+        set osd_craft_name_pos = 2426
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 5 characters
+        set osd_craft_name_pos = 2425
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 6 characters
+        set osd_craft_name_pos = 2424
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 7 characters
+        set osd_craft_name_pos = 2423
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 8 characters
+        set osd_craft_name_pos = 2422
+    #$ OPTION END
+#$ OPTION_GROUP END

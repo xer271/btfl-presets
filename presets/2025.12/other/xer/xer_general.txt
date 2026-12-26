@@ -1,0 +1,70 @@
+#$ TITLE: xer | General Setup
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: beeper, pilot name, props out, debug, xer
+#$ AUTHOR: xer
+#$ PARSER: MARKED
+#$ DESCRIPTION: Small settings for every quad. Untick what a quad shouldn't get.
+#$ DESCRIPTION:
+#$ DESCRIPTION: - Pilot name xer
+#$ DESCRIPTION: - Race beepers: RX lost and set, critical battery, startup, multi beeps
+#$ DESCRIPTION: - DShot beacon on RX lost and RX set
+#$ DESCRIPTION: - **Props out** reverses motor direction. Check before flying.
+#$ DESCRIPTION: - FFT debug mode, for blackbox noise checks
+#$ DESCRIPTION: - Cell voltage telemetry instead of pack voltage
+#$ DESCRIPTION: - Cell max 4.40 V, for LiHV
+#$ FORCE_OPTIONS_REVIEW: TRUE
+
+#$ OPTION BEGIN (CHECKED): Pilot name xer
+    set pilot_name = xer
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Race beepers
+    beeper -GYRO_CALIBRATED
+    beeper RX_LOST
+    beeper -RX_LOST_LANDING
+    beeper -DISARMING
+    beeper -ARMING
+    beeper -ARMING_GPS_FIX
+    beeper ARMING_GPS_NO_FIX
+    beeper BAT_CRIT_LOW
+    beeper -BAT_LOW
+    beeper -GPS_STATUS
+    beeper RX_SET
+    beeper -ACC_CALIBRATION
+    beeper -ACC_CALIBRATION_FAIL
+    beeper -READY_BEEP
+    beeper MULTI_BEEPS
+    beeper -DISARM_REPEAT
+    beeper -ARMED
+    beeper SYSTEM_INIT
+    beeper -ON_USB
+    beeper -BLACKBOX_ERASE
+    beeper -CRASHFLIP
+    beeper -CAM_CONNECTION_OPEN
+    beeper -CAM_CONNECTION_CLOSE
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): DShot beacon
+    beacon RX_LOST
+    beacon RX_SET
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Props out
+    set yaw_motors_reversed = ON
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): FFT debug
+    set debug_mode = FFT_FREQ
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Cell voltage telemetry
+    set report_cell_voltage = ON
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Cell max 4.40 V
+    set vbat_max_cell_voltage = 440
+#$ OPTION END
