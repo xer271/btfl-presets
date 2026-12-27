@@ -513,7 +513,7 @@
     },
     {
       "fullPath": "presets/2025.12/rates/xer/xer_freestyle.txt",
-      "hash": "cff6e178699a4bd0951de1c661543defff52a67a7c8f1afc5a5b23936502475b",
+      "hash": "76e0d2758d16ae6e51d7a0b2d0f15c9e3886974ca72e5a4d90759ef4edb9c28d",
       "title": "xer | Freestyle Rates",
       "firmware_version": [
         "2025.12",
@@ -534,7 +534,7 @@
     },
     {
       "fullPath": "presets/2025.12/rates/xer/xer_race.txt",
-      "hash": "4261152cd20fd5de47d8d2f1941b306d9526e87bf222f5c44532ae4656614f2e",
+      "hash": "f99c3c278f4a5afac950bc4072e438c197200f1649ca888c4f5201cdc5c69a15",
       "title": "xer | Race Rates",
       "firmware_version": [
         "2025.12",

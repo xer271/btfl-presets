@@ -7,13 +7,15 @@
 #$ KEYWORDS: racing, rates, actual, xer
 #$ AUTHOR: xer
 #$ PARSER: MARKED
-#$ DESCRIPTION: Actual rates. Center 150, expo 0.50, pitch 350, yaw 400.
+#$ DESCRIPTION: Actual rates on all 4 rate profiles. Pick roll 500 or 510, and the profiles are named after it.
 #$ DESCRIPTION:
-#$ DESCRIPTION: - Pick roll 500 or 510
-#$ DESCRIPTION: - Fills all 4 rate profiles, named after the roll max
+#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_race.png" alt="Rate curves for 500 and 510" width="100%"/>
 #$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_race.png" alt="Race rates: roll 500, pitch 350, yaw 400" width="100%"/>
-#$ DESCRIPTION:
+#$ DESCRIPTION: <table style="border-collapse: collapse; margin-top: 6px;">
+#$ DESCRIPTION: <tr><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Rate</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Roll</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Pitch</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Yaw</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Center R / P / Y</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Expo</th></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>500</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">500</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">350</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>510</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">510</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">350</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: </table>
 
 rateprofile 0
 set rates_type = ACTUAL
@@ -75,7 +77,7 @@ set roll_rate_limit = 1998
 set pitch_rate_limit = 1998
 set yaw_rate_limit = 1998
 
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Race rate
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rate
     #$ OPTION BEGIN (CHECKED): 500
         rateprofile 0
         set roll_srate = 50

@@ -7,21 +7,21 @@
 #$ KEYWORDS: freestyle, racing, rates, actual, xer
 #$ AUTHOR: xer
 #$ PARSER: MARKED
-#$ DESCRIPTION: Race rate on profile 1, freestyle sets on profiles 2 to 4.
+#$ DESCRIPTION: Actual rates. P1 is the race rate (500 or 510), P2 to P4 each get a freestyle rate. Profiles are named after the rate.
 #$ DESCRIPTION:
-#$ DESCRIPTION: - Pick a set for each profile. Defaults: P2 650, P3 720, P4 800
-#$ DESCRIPTION: - Profiles are named after their roll max
+#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_freestyle.png" alt="Rate curves for 500, 510, 650, 720, 800 and 850" width="100%"/>
 #$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_race.png" alt="Race rates: roll 500, pitch 350, yaw 400" width="100%"/>
+#$ DESCRIPTION: <table style="border-collapse: collapse; margin-top: 6px;">
+#$ DESCRIPTION: <tr><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Rate</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Roll</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Pitch</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Yaw</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Center R / P / Y</th><th style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #888;">Expo</th></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>500</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">500</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">350</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>510</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">510</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">350</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>650</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">650</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">600</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">600</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>720</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">720</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">720</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">720</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">190 / 190 / 190</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.56</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>800</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">800</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">800</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: <tr><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;"><strong>850</strong></td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">850</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">700</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">400</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">150 / 100 / 120</td><td style="padding: 2px 10px; text-align: right; border-bottom: 1px solid #444;">0.50</td></tr>
+#$ DESCRIPTION: </table>
 #$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_650.png" alt="650 / 600 / 600" width="100%"/>
-#$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_720.png" alt="720 on all axes, center 190" width="100%"/>
-#$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_800.png" alt="800 / 800 / 400" width="100%"/>
-#$ DESCRIPTION:
-#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_850.png" alt="850 / 700 / 400" width="100%"/>
-#$ DESCRIPTION:
+#$ DESCRIPTION: Defaults: P1 500, P2 650, P3 720, P4 800
 
 rateprofile 0
 set rates_type = ACTUAL
@@ -38,13 +38,13 @@ set roll_rate_limit = 1998
 set pitch_rate_limit = 1998
 set yaw_rate_limit = 1998
 
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Race rate
-    #$ OPTION BEGIN (CHECKED): 500
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) P1 rate (race)
+    #$ OPTION BEGIN (CHECKED): P1 500
         rateprofile 0
         set roll_srate = 50
         set rateprofile_name = 500
     #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): 510
+    #$ OPTION BEGIN (UNCHECKED): P1 510
         rateprofile 0
         set roll_srate = 51
         set rateprofile_name = 510
@@ -52,7 +52,7 @@ set yaw_rate_limit = 1998
 #$ OPTION_GROUP END
 
 rateprofile 1
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Profile 2
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) P2 rate
     #$ OPTION BEGIN (CHECKED): P2 650
         set rates_type = ACTUAL
         set quickrates_rc_expo = OFF
@@ -124,7 +124,7 @@ rateprofile 1
 #$ OPTION_GROUP END
 
 rateprofile 2
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Profile 3
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) P3 rate
     #$ OPTION BEGIN (UNCHECKED): P3 650
         set rates_type = ACTUAL
         set quickrates_rc_expo = OFF
@@ -196,7 +196,7 @@ rateprofile 2
 #$ OPTION_GROUP END
 
 rateprofile 3
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Profile 4
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) P4 rate
     #$ OPTION BEGIN (UNCHECKED): P4 650
         set rates_type = ACTUAL
         set quickrates_rc_expo = OFF
