@@ -11,6 +11,9 @@
 #$ DESCRIPTION:
 #$ DESCRIPTION: - Pick roll 500 or 510
 #$ DESCRIPTION: - Fills all 4 rate profiles, named after the roll max
+#$ DESCRIPTION:
+#$ DESCRIPTION: <img src="https://raw.githubusercontent.com/xer271/btfl-presets/testing/assets/rates/rates_race.png" alt="Race rates: roll 500, pitch 350, yaw 400" width="100%"/>
+#$ DESCRIPTION:
 
 rateprofile 0
 set rates_type = ACTUAL
