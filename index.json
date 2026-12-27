@@ -143,10 +143,12 @@
     ],
     "category": [
       "BNF",
+      "FILTERS",
       "MODES",
       "OSD",
       "OTHER",
       "RATES",
+      "TUNE",
       "VTX"
     ],
     "author": [
@@ -154,6 +156,7 @@
       "xer"
     ],
     "keywords": [
+      "1S",
       "4in1",
       "5 inch",
       "5\"",
@@ -165,13 +168,18 @@
       "analog",
       "arm",
       "aux",
+      "basic",
       "beeper",
       "betafpv",
+      "brushless",
       "clear",
       "debug",
+      "default",
       "defaults",
       "f7",
       "f745",
+      "filter",
+      "filters",
       "foxeer",
       "freestyle",
       "g473",
@@ -185,6 +193,7 @@
       "meteor65",
       "modes",
       "OSD",
+      "pid",
       "pilot name",
       "pit mode",
       "pro spec",
@@ -198,10 +207,13 @@
       "skystars",
       "spec",
       "switches",
+      "tdog",
       "tiny trainer",
       "tt",
+      "tune",
       "turtle",
       "udl",
+      "ultralight",
       "vtx",
       "vtx table",
       "vtxtable",
@@ -331,6 +343,25 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2025.12/filters/defaults.txt",
+      "hash": "beaa6c33ad3a8b45123092f32b91ac6f5b5088d760f0b58ae0be99fdb6fe889d",
+      "title": "Default 2025.12 Filter settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "filter",
+        "filters",
+        "reset"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2025.12/modes/xer/xer_modes.txt",
       "hash": "d1cba32d9fdc606d6cfdb9c5a1b8aa0458488efd15197c2b4118013ee1daeaae",
       "title": "xer | Modes",
@@ -408,6 +439,30 @@
         "xer"
       ],
       "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/tdog/tdog_whoop_tune.txt",
+      "hash": "717f953e8e152a51222be61dbf5a05f0f4a719cb6d9539c24d9acedbb15cc98e",
+      "title": "TDog Ultralight 65mm V2 Tune 2025.12",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "tdog",
+        "xer",
+        "ultralight",
+        "tune",
+        "1S",
+        "race",
+        "whoop",
+        "65mm",
+        "brushless"
+      ],
+      "author": "xer",
+      "force_options_review": true,
       "priority": 0
     },
     {
@@ -498,6 +553,27 @@
       "priority": 10000
     },
     {
+      "fullPath": "presets/2025.12/tune/defaults.txt",
+      "hash": "89ed147635e23bf77fb080364d8de0f482335fd5e383695b52d49b408f9b30d0",
+      "title": "Betaflight 2025.12 TUNE defaults",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "tune",
+        "pid",
+        "basic",
+        "default"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/vtx/xer/xer_vtx_betafpv_air_4in1.txt",
       "hash": "f38dc1926aecbf3691401f1106fe49ec68588e51e087595a0367283706293475",
       "title": "xer | VTX: BetaFPV Air 4in1",
@@ -523,6 +599,25 @@
       ],
       "author": "xer",
       "priority": 1000000
+    },
+    {
+      "fullPath": "presets/2026.12/filters/defaults.txt",
+      "hash": "e466f82b481a3562552c7dccf3017eb2f1300843e9b2fac392430e3631fcd1cb",
+      "title": "Default 2026.12 Filter settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "filter",
+        "filters",
+        "reset"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 100
     },
     {
       "fullPath": "presets/2026.12/osd/defaults.txt",
@@ -582,6 +677,70 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2026.12/other/tdog/tdog_whoop_tune.txt",
+      "hash": "a3c248bbe518bee77e81190af4a3c1180e1c1878990f741aea977db150661f7a",
+      "title": "TDog Ultralight 65mm V2 Tune 2026.12",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "tdog",
+        "xer",
+        "ultralight",
+        "tune",
+        "1S",
+        "race",
+        "whoop",
+        "65mm",
+        "brushless"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/tune/defaults.txt",
+      "hash": "a2aa4bc0e6bdf9b1f1545f5306269994f4b0c0aeb45f8714ad9af94fb6556dc6",
+      "title": "Betaflight 2026.12 TUNE defaults",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "tune",
+        "pid",
+        "basic",
+        "default"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/filters/defaults.txt",
+      "hash": "3591d658bb97c810869dc13574c6b20e06c6b27c89dbeba6f3b499825c133d0a",
+      "title": "Default 2026.6 Filter settings",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "filter",
+        "filters",
+        "reset"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2026.6/osd/defaults.txt",
       "hash": "9ce1c1dbcaf9e8565112d17c57d1d3d5ae3a297f6dfa88415bdede9b2edb2713",
       "title": "Default 2026.6 OSD settings",
@@ -636,6 +795,51 @@
         "xer"
       ],
       "author": "xer",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/other/tdog/tdog_whoop_tune.txt",
+      "hash": "b664bb523ade098b4fabec0fa37febc41a65154357956d0203c403901043bf6a",
+      "title": "TDog Ultralight 65mm V2 Tune 2026.6",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "tdog",
+        "xer",
+        "ultralight",
+        "tune",
+        "1S",
+        "race",
+        "whoop",
+        "65mm",
+        "brushless"
+      ],
+      "author": "xer",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/tune/defaults.txt",
+      "hash": "10b4dc48294028d5441bfbcab10be1b22ee5be32cb882df717d9bc6da3fd5d12",
+      "title": "Betaflight 2026.6 TUNE defaults",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "tune",
+        "pid",
+        "basic",
+        "default"
+      ],
+      "author": "Betaflight",
+      "hidden": true,
       "priority": 0
     },
     {
